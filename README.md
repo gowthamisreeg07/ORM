@@ -26,6 +26,7 @@ Execute Django admin and create details for 10 books
 
 ## PROGRAM
 '''
+
 admin.py
 
 from django.contrib import admin
@@ -90,6 +91,7 @@ class Order(models.Model):
 
     class Meta:
         verbose_name_plural = "Orders"
+
 
 '''
 
